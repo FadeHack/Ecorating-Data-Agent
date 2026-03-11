@@ -1,0 +1,8 @@
+# Backend Services
+
+# This directory contains shared service modules used across the backend.
+#
+# Examples:
+#   groq.service.js         →  Groq LLM API client wrapper
+#   config.service.js       →  Centralized environment variable loader
+#   logger.service.js       →  Logging utility

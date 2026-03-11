@@ -1,0 +1,7 @@
+# Backend Routes
+
+# This directory contains Express route handlers.
+# Each file in this folder maps to a specific API route group.
+#
+# Example:
+#   agent.routes.js  →  /agent/query endpoint

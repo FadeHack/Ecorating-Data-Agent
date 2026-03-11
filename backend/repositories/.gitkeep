@@ -1,0 +1,7 @@
+# Backend Repositories
+
+# This directory contains data access layer modules.
+# Repositories abstract all direct database interactions (SQLite).
+#
+# Examples:
+#   conversation.repository.js  →  Store and retrieve conversation history

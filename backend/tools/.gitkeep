@@ -1,0 +1,9 @@
+# Backend Tools
+
+# This directory contains the tool implementations available to the AI agent.
+# Each tool file exposes a function that the agent can call during reasoning.
+#
+# Tools defined:
+#   emissions.tool.js     →  get_emissions_data(company, year)
+#   esg.tool.js           →  get_supplier_esg_score(supplier_name)
+#   tool.registry.js      →  Maps tool names to their handler functions

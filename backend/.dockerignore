@@ -1,0 +1,5 @@
+node_modules
+.env
+data/eco_rating.db
+logs
+*.log

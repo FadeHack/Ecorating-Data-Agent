@@ -1,0 +1,8 @@
+# Backend Agents
+
+# This directory contains the AI agent orchestration logic.
+# The agent orchestrator manages the LLM interaction loop,
+# tool selection, tool execution, and final response generation.
+#
+# Example:
+#   agent.orchestrator.js  →  Core LLM + tool loop
