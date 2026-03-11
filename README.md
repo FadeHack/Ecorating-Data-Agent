@@ -11,8 +11,6 @@ A fully autonomous, full-stack AI orchestrator designed for environmental data a
 *   **Dynamic Tool Ecosystem**: 
     1.  `get_emissions_data`: Fetches Scope 1, 2, and 3 footprint data by region/year.
     2.  `get_supplier_esg_score`: Evaluates supplier risk profiles and returns compliance scores.
-    3.  `check_compliance`: Audits regulatory criteria (e.g., CBAM, CSRD).
-    4.  `get_current_weather`: Live climate data utility.
 *   **Dark Mode Glassmorphism UI**: Tailwind CSS interface customized to precisely match the `#A259FF` brand color palette. Responsive sidebar, smooth animations, and Markdown-rendered intelligent answers.
 
 ## Tech Stack
